@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="docs/assets/readme-banner.svg" alt="JONY-AI - reserved placeholder" width="100%" />
+</p>
+
+<h1 align="center">JONY-AI</h1>
+
+<p align="center">Reserved for future open-source work. Nothing to install or run yet.</p>
+
+<p align="center">
+  <kbd>Placeholder</kbd> <kbd>No code yet</kbd> <kbd>Reserved</kbd>
+</p>
+
+<p align="center">
+  
+</p>
+
 # jony-ai
 
 Placeholder repository.
